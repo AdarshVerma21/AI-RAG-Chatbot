@@ -1,5 +1,7 @@
 # AI-RAG-Chatbot
 
+[![CI](https://github.com/AdarshVerma21/AI-RAG-Chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/AdarshVerma21/AI-RAG-Chatbot/actions/workflows/ci.yml)
+
 Multi-user Retrieval-Augmented Generation (RAG) backend built with FastAPI, LangChain LCEL, ChromaDB, HuggingFace embeddings, and Groq LLM inference with JWT authentication and PDF source citations.
 
 ---
